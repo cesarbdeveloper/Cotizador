@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https //fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com/css2?family=Open+Sans:wgth@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Cotizador</title>
+</head>
+<body>
+    <div id="container">
+        <img src="cotizador.svg" alt="">
+        <div id="coin-container">
+            <form id="coin-form">
+                <div class="coin-input-container">
+                    <label for="coin">ELIGE TU MONEDA</label>
+                    <select class="coin-input" id="coin">
+                        <option selected disabled value="">Selecciona una modena</option>
+                        <option value="USD">Dolar</option>
+                        <option value="EUR">Euros</option>
+                        <option value="ARS">Pesos Argentinos</option>
+                        <option value="VES">Bolivares</option>
+                    </select>
+                </div>
+                <div class="coin-input-container">
+                    <label for="crypto">ELIGE TU CYRPTOMONEDA</label>
+                    <select class="coin-input" id="crypto">
+                        <option selected disabled value="">Selecciona una cryptomoneda</option>
+                        <option value="BTC">Bitcoin</option>
+                        <option value="ETH">Ethereum</option>
+                        <option value="AXS">AXS</option>
+                        <option value="BNB">Binance Coin</option>
+                    </select>
+                </div>
+                <div class="coin-input-container">
+                    <label for="amount">MONTO</label>
+                    <input type="number" class="coin-input" id="amount" placeholder="Monto">
+                </div>
+                <button id="form-btn" type="submit">COTIZAR</button>
+            </form>
+            <div id="coin-info"></div>
+        </div>
+    </div>
+    <footer>
+        <p>Desarrollado por:
+            <a href="https://github.com/cesarbdeveloper" target="_blank">César Barazarte</a>
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
